@@ -332,3 +332,29 @@
     document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
     size(); start();
 })();
+
+
+// Footer penguin: the pupils follow the pointer.
+(function () {
+    'use strict';
+    var svg = document.getElementById('penguin');
+    if (!svg) return;
+    var pupils = svg.querySelectorAll('.pupil');
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) return;
+    var MAX = 2.6; // how far a pupil can move inside the eye, in svg units
+
+    document.addEventListener('pointermove', function (e) {
+        var box = svg.getBoundingClientRect();
+        var scale = box.width / 80;
+        for (var i = 0; i < pupils.length; i++) {
+            var p = pupils[i];
+            var cx = box.left + Number(p.getAttribute('cx')) * scale;
+            var cy = box.top + Number(p.getAttribute('cy')) * scale;
+            var dx = e.clientX - cx, dy = e.clientY - cy;
+            var dist = Math.sqrt(dx * dx + dy * dy) || 1;
+            var k = Math.min(MAX, dist / 40);
+            p.style.transform = 'translate(' + (dx / dist * k) + 'px,' + (dy / dist * k) + 'px)';
+        }
+    });
+})();

@@ -57,7 +57,10 @@ li { margin-bottom: 0.35rem; }
 footer { margin-top: 6rem; }
 .contact { display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; margin: 0 0 1.5rem; padding: 0; list-style: none; }
 .contact li { margin: 0; }
-footer p { color: var(--muted); }
+footer p { color: var(--muted); margin: 0; }
+.foot-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+.penguin { flex: none; }
+.pupil { transition: transform 0.08s linear; }
 
 /* ---------- Sorting visualizer ---------- */
 .viz { margin-top: 1.25rem; }
