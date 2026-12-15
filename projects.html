@@ -1,272 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - Quincy Loegering</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Quincy Loegering</title>
+<meta name="description" content="Machine learning, mobile app, and data structures projects by Quincy Loegering.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08182b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <h2>Quincy Loegering</h2>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="home.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="projects.html" class="nav-link active">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="interests.html" class="nav-link">Interests</a>
-                </li>
-            </ul>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="home.html">Quincy Loegering</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="interests.html">Interests</a></li>
+      </ul>
     </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <h1>Projects</h1>
+    <p class="lede">Machine learning, mobile apps, and data structures work from camp, class, and on my own.</p>
+  </div>
+</section>
 
-    <main>
-        <section class="page-hero">
-            <div class="container">
-                <h1 class="page-title">My Projects</h1>
-                <p class="page-subtitle">Exploring technology through hands-on projects and innovation</p>
-            </div>
-        </section>
-
-        <section class="projects-section">
-            <div class="container">
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Exoplanet Detection Program</h3>
-                            <div class="project-links">
-                                <a href="#" class="project-link">View Code</a>
-                            </div>
-                        </div>
-                        <p class="project-description">
-                            Developed a machine learning program to detect exoplanets using astronomical data analysis. 
-                            This project was created during the InspiritAI Camp where I investigated ethical applications 
-                            of artificial intelligence and applied AI concepts to real-world challenges.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Machine Learning</span>
-                            <span class="tech-tag">Data Analysis</span>
-                            <span class="tech-tag">Astronomy</span>
-                        </div>
-                        <div class="project-highlights">
-                            <h4>Key Features:</h4>
-                            <ul>
-                                <li>Automated exoplanet classification system</li>
-                                <li>Real-time astronomical data processing</li>
-                                <li>Machine learning model training and validation</li>
-                                <li>Collaborative development with peers</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Mobile Application Development</h3>
-                            <div class="project-links">
-                                <a href="#" class="project-link">View Code</a>
-                            </div>
-                        </div>
-                        <p class="project-description">
-                            Created mobile applications using Swift, focusing on user experience and functionality. 
-                            This project demonstrates my proficiency in iOS development and mobile app design principles.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Swift</span>
-                            <span class="tech-tag">iOS</span>
-                            <span class="tech-tag">Mobile Development</span>
-                            <span class="tech-tag">UI/UX</span>
-                        </div>
-                        <div class="project-highlights">
-                            <h4>Key Features:</h4>
-                            <ul>
-                                <li>Native iOS application development</li>
-                                <li>Intuitive user interface design</li>
-                                <li>Core functionality implementation</li>
-                                <li>App Store deployment ready</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>EECS 280 Data Structures</h3>
-                            <div class="project-links">
-                                <a href="#" class="project-link">View Code</a>
-                            </div>
-                        </div>
-                        <p class="project-description">
-                            Implemented various data structures and algorithms in C++ as part of EECS 280 coursework 
-                            at University of Michigan. Focused on efficiency, optimization, and understanding computational complexity.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">C++</span>
-                            <span class="tech-tag">Algorithms</span>
-                            <span class="tech-tag">Data Structures</span>
-                            <span class="tech-tag">Optimization</span>
-                        </div>
-                        <div class="project-highlights">
-                            <h4>Key Features:</h4>
-                            <ul>
-                                <li>Custom data structure implementations</li>
-                                <li>Algorithm optimization techniques</li>
-                                <li>Performance analysis and testing</li>
-                                <li>Memory management best practices</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Personal Website</h3>
-                            <div class="project-links">
-                                <a href="index.html" class="project-link">Live Demo</a>
-                                <a href="#" class="project-link">View Code</a>
-                            </div>
-                        </div>
-                        <p class="project-description">
-                            Designed and developed this responsive personal website showcasing my skills, projects, 
-                            and experience. Built with modern web technologies and featuring a sleek dark theme.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">HTML5</span>
-                            <span class="tech-tag">CSS3</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Responsive Design</span>
-                        </div>
-                        <div class="project-highlights">
-                            <h4>Key Features:</h4>
-                            <ul>
-                                <li>Fully responsive design</li>
-                                <li>Dark theme with modern aesthetics</li>
-                                <li>Smooth animations and transitions</li>
-                                <li>Multi-page navigation system</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>AI Ethics Research</h3>
-                            <div class="project-links">
-                                <a href="#" class="project-link">View Research</a>
-                            </div>
-                        </div>
-                        <p class="project-description">
-                            Conducted research on ethical applications of artificial intelligence during InspiritAI Camp. 
-                            Explored the intersection of AI technology and ethical considerations in real-world applications.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Research</span>
-                            <span class="tech-tag">AI Ethics</span>
-                            <span class="tech-tag">Machine Learning</span>
-                            <span class="tech-tag">Analysis</span>
-                        </div>
-                        <div class="project-highlights">
-                            <h4>Key Features:</h4>
-                            <ul>
-                                <li>Ethical AI framework development</li>
-                                <li>Case study analysis</li>
-                                <li>Collaborative research methodology</li>
-                                <li>Presentation and documentation</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Algorithm Visualizer</h3>
-                            <div class="project-links">
-                                <a href="#" class="project-link">Live Demo</a>
-                                <a href="#" class="project-link">View Code</a>
-                            </div>
-                        </div>
-                        <p class="project-description">
-                            Interactive visualization tool for common sorting and searching algorithms. 
-                            Helps students understand algorithm behavior through visual representation and step-by-step execution.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Canvas API</span>
-                            <span class="tech-tag">Algorithms</span>
-                            <span class="tech-tag">Visualization</span>
-                        </div>
-                        <div class="project-highlights">
-                            <h4>Key Features:</h4>
-                            <ul>
-                                <li>Real-time algorithm visualization</li>
-                                <li>Multiple sorting algorithms</li>
-                                <li>Interactive speed controls</li>
-                                <li>Educational interface design</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="skills-showcase">
-            <div class="container">
-                <h2 class="section-title">Technical Skills Demonstrated</h2>
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <h3>Programming Languages</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Swift</span>
-                            <span class="skill-tag">Java</span>
-                            <span class="skill-tag">C++</span>
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">JavaScript</span>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3>Technologies & Frameworks</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Machine Learning</span>
-                            <span class="skill-tag">Data Analysis</span>
-                            <span class="skill-tag">Mobile Development</span>
-                            <span class="skill-tag">Web Development</span>
-                            <span class="skill-tag">Algorithm Design</span>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3>Tools & Platforms</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">iOS Development</span>
-                            <span class="tech-tag">Visual Studio</span>
-                            <span class="tech-tag">Jupyter Notebooks</span>
-                            <span class="tech-tag">Photoshop</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2024 Quincy Loegering. All rights reserved.</p>
-                <div class="social-links">
-                    <a href="mailto:quincy@umich.edu" class="social-link">Email</a>
-                    <a href="https://github.com/quincylo" target="_blank" class="social-link">GitHub</a>
-                    <a href="https://www.linkedin.com/in/quincy-loegering-944617324/" target="_blank" class="social-link">LinkedIn</a>
-                </div>
-            </div>
+<section class="section" aria-label="Project list">
+  <div class="wrap">
+    <div class="entries">
+      <article class="entry">
+        <div class="entry-meta">Python, machine learning, data analysis</div>
+        <div class="entry-body">
+          <h3>Exoplanet Detection Program</h3>
+          <p>A machine learning program that classifies exoplanets from astronomical data. I built it with peers at the InspiritAI Camp in 2024.</p>
         </div>
-    </footer>
-
-    <script src="script.js"></script>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">Swift, iOS</div>
+        <div class="entry-body">
+          <h3>Mobile Application Development</h3>
+          <p>iOS apps written in Swift, with a focus on user interface and user experience.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">C++</div>
+        <div class="entry-body">
+          <h3>EECS 280 Data Structures</h3>
+          <p>C++ implementations of data structures and algorithms from my University of Michigan coursework, written with an emphasis on efficiency.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">HTML, CSS, JavaScript</div>
+        <div class="entry-body">
+          <h3>Personal Website</h3>
+          <p>This site: a responsive portfolio built with HTML5, CSS3, and JavaScript.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">Research</div>
+        <div class="entry-body">
+          <h3>AI Ethics Research</h3>
+          <p>Research on the ethical use of AI, completed at the InspiritAI Camp.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">JavaScript</div>
+        <div class="entry-body">
+          <h3>Algorithm Visualizer</h3>
+          <p>An interactive tool that shows how common sorting and searching algorithms work, step by step.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-bar">
+    <p>&copy; 2026 Quincy Loegering</p>
+    <div class="footer-links">
+      <a href="mailto:quincylo@umich.edu">Email</a>
+      <a href="https://github.com/quincylo">GitHub</a>
+      <a href="https://www.linkedin.com/in/quincy-loegering-944617324/">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

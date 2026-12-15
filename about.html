@@ -1,173 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Quincy Loegering</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Quincy Loegering</title>
+<meta name="description" content="Education, skills, and work experience of Quincy Loegering.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08182b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <h2>Quincy Loegering</h2>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="home.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link active">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="projects.html" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="interests.html" class="nav-link">Interests</a>
-                </li>
-            </ul>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="home.html">Quincy Loegering</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="interests.html">Interests</a></li>
+      </ul>
     </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <h1>About</h1>
+    <p class="lede">My journey, education, and experience.</p>
+  </div>
+</section>
 
-    <main>
-        <section class="page-hero">
-            <div class="container">
-                <h1 class="page-title">About Me</h1>
-                <p class="page-subtitle">Get to know my journey, education, and experience</p>
-            </div>
-        </section>
+<section class="section" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">My story</h2>
+    <p>I'm a Computer Science student at the University of Michigan. I'm interested in AI applications and mobile development, and outside of class you'll find me listening to music, watching movies, or playing tennis.</p>
+  </div>
+</section>
 
-        <section class="about-content">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="about-text">
-                        <h2>My Story</h2>
-                        <p>
-                            I'm Quincy Loegering, a Computer Science student at the University of Michigan. 
-                            My passion for technology drives me to explore innovative solutions and 
-                            tackle complex problems through code.
-                        </p>
-                        <p>
-                            Currently focused on building strong foundations in data structures, 
-                            algorithms, and software engineering. I'm particularly interested in 
-                            AI applications, mobile development, and creating technology that makes 
-                            a real difference in people's lives.
-                        </p>
-                        <p>
-                            When I'm not coding, you can find me enjoying music, 
-                            watching movies, or playing tennis. I believe in continuous learning 
-                            and collaboration to drive innovation forward.
-                        </p>
-                    </div>
-                    
-                    <div class="skills-section">
-                        <h2>Technical Skills</h2>
-                        <div class="skills-grid">
-                            <div class="skill-category">
-                                <h3>Programming Languages</h3>
-                                <div class="skill-tags">
-                                    <span class="skill-tag">Swift</span>
-                                    <span class="skill-tag">Java</span>
-                                    <span class="skill-tag">C++</span>
-                                    <span class="skill-tag">Python</span>
-                                    <span class="skill-tag">Scratch</span>
-                                </div>
-                            </div>
-                            <div class="skill-category">
-                                <h3>Technologies</h3>
-                                <div class="skill-tags">
-                                    <span class="skill-tag">Data Structures</span>
-                                    <span class="skill-tag">Algorithms</span>
-                                    <span class="skill-tag">Machine Learning</span>
-                                    <span class="skill-tag">Mobile Development</span>
-                                </div>
-                            </div>
-                            <div class="skill-category">
-                                <h3>Tools & Software</h3>
-                                <div class="skill-tags">
-                                    <span class="skill-tag">Microsoft Office</span>
-                                    <span class="skill-tag">GSuite</span>
-                                    <span class="skill-tag">Photoshop</span>
-                                    <span class="skill-tag">Troubleshooting</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section class="section" aria-labelledby="skills">
+  <div class="wrap">
+    <h2 id="skills">Technical skills</h2>
+    <dl class="facts">
+      <dt>Programming languages</dt>
+      <dd>Swift, Java, C++, Python, JavaScript, Scratch</dd>
+      <dt>Technologies</dt>
+      <dd>Data structures, algorithms, machine learning, data analysis, mobile development, web development</dd>
+      <dt>Tools and software</dt>
+      <dd>Git, Jupyter Notebooks, Visual Studio, Photoshop, Microsoft Office, Google Workspace, troubleshooting</dd>
+    </dl>
+  </div>
+</section>
 
-        <section class="education-section">
-            <div class="container">
-                <h2 class="section-title">Education</h2>
-                <div class="education-timeline">
-                    <div class="education-item">
-                        <div class="education-header">
-                            <h3>University of Michigan, Ann Arbor</h3>
-                            <span class="education-period">August 2025 - June 2029</span>
-                        </div>
-                        <p class="education-degree">Bachelor of Science in Computer Science</p>
-                        <p class="education-description">
-                            Currently pursuing a comprehensive Computer Science curriculum covering algorithms, 
-                            data structures, software engineering, and computer systems. Focused on building 
-                            strong foundations in programming and problem-solving.
-                        </p>
-                        <div class="education-highlights">
-                            <h4>Relevant Coursework:</h4>
-                            <ul>
-                                <li>EECS 280 - Data Structures</li>
-                                <li>AP Computer Science</li>
-                                <li>Mobile Application Development</li>
-                                <li>AP Calculus BC</li>
-                                <li>AP Physics 1/C</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="experience-section">
-            <div class="container">
-                <h2 class="section-title">Work Experience</h2>
-                <div class="experience-timeline">
-                    <div class="experience-item">
-                        <div class="experience-header">
-                            <h3>Head Counselor</h3>
-                            <span class="experience-company">Burr Oak Camp, St. Louis</span>
-                            <span class="experience-period">Summers 2021-2025</span>
-                        </div>
-                        <div class="experience-description">
-                            <ul>
-                                <li>Supervised groups of up to 16 children (ages 3–12), ensuring a safe and engaging environment</li>
-                                <li>Promoted social, emotional, and cognitive growth through structured activities</li>
-                                <li>Trained and mentored Assistant Counselors and Middle School Counselors</li>
-                                <li>Amplified team performance and readiness for daily camp operations</li>
-                                <li>Applied leadership, communication, and problem-solving skills in fast-paced environment</li>
-                                <li>Managed challenges and maintained program quality standards</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2024 Quincy Loegering. All rights reserved.</p>
-                <div class="social-links">
-                    <a href="mailto:quincy@umich.edu" class="social-link">Email</a>
-                    <a href="https://github.com/quincylo" target="_blank" class="social-link">GitHub</a>
-                    <a href="https://www.linkedin.com/in/quincy-loegering-944617324/" target="_blank" class="social-link">LinkedIn</a>
-                </div>
-            </div>
+<section class="section" aria-labelledby="education">
+  <div class="wrap">
+    <h2 id="education">Education</h2>
+    <div class="entries">
+      <article class="entry">
+        <div class="entry-meta">August 2025 to June 2029</div>
+        <div class="entry-body">
+          <h3>University of Michigan</h3>
+          <p class="sub">Bachelor of Science in Computer Science, Ann Arbor</p>
+          <p>Relevant coursework:</p>
+          <ul>
+            <li>EECS 280, Data Structures</li>
+            <li>AP Computer Science</li>
+            <li>Mobile Application Development</li>
+            <li>AP Calculus BC</li>
+            <li>AP Physics 1 and C</li>
+          </ul>
         </div>
-    </footer>
+      </article>
+    </div>
+  </div>
+</section>
 
-    <script src="script.js"></script>
+<section class="section" aria-labelledby="experience">
+  <div class="wrap">
+    <h2 id="experience">Work experience</h2>
+    <div class="entries">
+      <article class="entry">
+        <div class="entry-meta">Summers 2021 to 2025</div>
+        <div class="entry-body">
+          <h3>Head Counselor</h3>
+          <p class="sub">Burr Oak Camp, St. Louis</p>
+          <ul>
+            <li>Supervised groups of up to 16 children ages 3 to 12</li>
+            <li>Trained and mentored assistant and middle school counselors</li>
+            <li>Managed daily camp operations</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-bar">
+    <p>&copy; 2026 Quincy Loegering</p>
+    <div class="footer-links">
+      <a href="mailto:quincylo@umich.edu">Email</a>
+      <a href="https://github.com/quincylo">GitHub</a>
+      <a href="https://www.linkedin.com/in/quincy-loegering-944617324/">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

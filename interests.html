@@ -1,243 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interests - Quincy Loegering</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interests | Quincy Loegering</title>
+<meta name="description" content="Music, movies, tennis, soccer, AI, and leadership: Quincy Loegering's interests and activities.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08182b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <h2>Quincy Loegering</h2>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="home.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="projects.html" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="interests.html" class="nav-link active">Interests</a>
-                </li>
-            </ul>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="home.html">Quincy Loegering</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="interests.html" aria-current="page">Interests</a></li>
+      </ul>
     </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <h1>Interests</h1>
+    <p class="lede">Sports, music, and leadership beyond coding.</p>
+  </div>
+</section>
 
-    <main>
-        <section class="page-hero">
-            <div class="container">
-                <h1 class="page-title">My Interests</h1>
-                <p class="page-subtitle">Beyond coding - exploring passions in sports, music, and leadership</p>
-            </div>
-        </section>
+<section class="section" aria-labelledby="outside">
+  <div class="wrap">
+    <h2 id="outside">What I'm into</h2>
+    <dl class="facts">
+      <dt>Music</dt>
+      <dd>I listen to many genres. Laufey, jazz, and indie artists are favorites, and I put on classical music when I need to focus.</dd>
+      <dt>Movies</dt>
+      <dd>Sci-fi, comedies, and spy films. I value a well-told story.</dd>
+      <dt>Tennis</dt>
+      <dd>It rewards strategy, focus, and fitness, and it teaches sportsmanship.</dd>
+      <dt>Soccer</dt>
+      <dd>Teamwork, resilience, and strategic thinking on the field.</dd>
+      <dt>Artificial intelligence</dt>
+      <dd>Ethical AI, machine learning, data analysis, and using them to solve practical problems. InspiritAI Camp got me started.</dd>
+      <dt>Leadership and mentoring</dt>
+      <dd>Team building, mentoring others, and clear communication.</dd>
+    </dl>
+  </div>
+</section>
 
-        <section class="interests-content">
-            <div class="container">
-                <div class="interests-grid">
-                    <div class="interest-card">
-                        <div class="interest-icon">🎵</div>
-                        <h3>Music & Entertainment</h3>
-                        <p>
-                            I'm a huge fan of all types of music and love listening to everything. 
-                            Music has always been a source of inspiration and relaxation for me, 
-                            helping me stay creative and focused. 
-                        </p>
-                        <div class="interest-details">
-                            <h4>Favorite Artists:</h4>
-                            <ul>
-                                <li>Laufey</li>
-                                <li>Various jazz and indie artists</li>
-                                <li>Classical music for focus</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">🎬</div>
-                        <h3>Movies & Entertainment</h3>
-                        <p>
-                            I enjoy watching movies and exploring different forms of visual storytelling. 
-                            From classic films to modern cinema, I appreciate the art of storytelling 
-                            and how it can inspire creative thinking.
-                        </p>
-                        <div class="interest-details">
-                            <h4>Favorite Genres:</h4>
-                            <ul>
-                                <li>Sci-fi</li>
-                                <li>Comedys</li>
-                                <li>Bad Spy Movies</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">🎾</div>
-                        <h3>Tennis</h3>
-                        <p>
-                            Tennis has taught me valuable lessons about strategy, focus, and continuous improvement. 
-                            I enjoy the mental challenge and physical activity that comes with the sport.
-                        </p>
-                        <div class="interest-details">
-                            <h4>What I Love:</h4>
-                            <ul>
-                                <li>Strategic thinking and quick decision making</li>
-                                <li>Physical fitness and coordination</li>
-                                <li>Competitive spirit and sportsmanship</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">⚽</div>
-                        <h3>Soccer</h3>
-                        <p>
-                            Soccer has shaped my character and work ethic. The sport has taught me about 
-                            resilience, collaboration, and the importance of supporting teammates.
-                        </p>
-                        <div class="interest-details">
-                            <h4>Key Lessons:</h4>
-                            <ul>
-                                <li>Teamwork and collaboration</li>
-                                <li>Resilience and perseverance</li>
-                                <li>Strategic thinking on the field</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">🤖</div>
-                        <h3>Artificial Intelligence</h3>
-                        <p>
-                            My participation in InspiritAI Camp opened my eyes to the fascinating world 
-                            of AI and its ethical applications. I'm passionate about exploring how 
-                            artificial intelligence can be used responsibly to solve real-world problems.
-                        </p>
-                        <div class="interest-details">
-                            <h4>AI Focus Areas:</h4>
-                            <ul>
-                                <li>Ethical AI applications</li>
-                                <li>Machine learning algorithms</li>
-                                <li>Data analysis and classification</li>
-                                <li>Real-world problem solving</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">👥</div>
-                        <h3>Leadership & Mentoring</h3>
-                        <p>
-                            I enjoy helping others grow and succeed. Through various leadership roles, 
-                            I've developed strong communication and mentoring skills that I apply 
-                            both in academic and personal settings.
-                        </p>
-                        <div class="interest-details">
-                            <h4>Leadership Focus:</h4>
-                            <ul>
-                                <li>Team building and collaboration</li>
-                                <li>Mentoring and supporting others</li>
-                                <li>Communication and problem-solving</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="extracurricular-section">
-            <div class="container">
-                <h2 class="section-title">Recent Activities</h2>
-                <div class="activity-timeline">
-                    <div class="activity-item">
-                        <div class="activity-header">
-                            <h3>InspiritAI Camp</h3>
-                            <span class="activity-organization">AI Research Program</span>
-                            <span class="activity-period">2024</span>
-                        </div>
-                        <div class="activity-description">
-                            <ul>
-                                <li>Investigated ethical applications of artificial intelligence</li>
-                                <li>Applied AI concepts to real-world challenges</li>
-                                <li>Developed a detection program for exoplanets using machine learning</li>
-                                <li>Analyzed and classified astronomical data</li>
-                                <li>Collaborated with peers to design AI-based solutions</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="activity-item">
-                        <div class="activity-header">
-                            <h3>Head Counselor</h3>
-                            <span class="activity-organization">Burr Oak Camp</span>
-                            <span class="activity-period">Summers 2021-2025</span>
-                        </div>
-                        <div class="activity-description">
-                            <ul>
-                                <li>Supervised groups of up to 16 children (ages 3–12)</li>
-                                <li>Promoted social, emotional, and cognitive growth</li>
-                                <li>Trained and mentored Assistant Counselors</li>
-                                <li>Applied leadership and communication skills in fast-paced environment</li>
-                                <li>Managed challenges and maintained program quality</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="personal-qualities">
-            <div class="container">
-                <h2 class="section-title">Personal Qualities</h2>
-                <div class="qualities-grid">
-                    <div class="quality-item">
-                        <h3>Leadership</h3>
-                        <p>Demonstrated through captain roles in tennis and head counselor position</p>
-                    </div>
-                    <div class="quality-item">
-                        <h3>Collaboration</h3>
-                        <p>Strong team player in sports, work, and academic settings</p>
-                    </div>
-                    <div class="quality-item">
-                        <h3>Positivity</h3>
-                        <p>Maintains optimistic attitude and encourages others</p>
-                    </div>
-                    <div class="quality-item">
-                        <h3>Problem Solving</h3>
-                        <p>Applies analytical thinking to complex challenges</p>
-                    </div>
-                    <div class="quality-item">
-                        <h3>Customer Service</h3>
-                        <p>Excellent communication and service skills from camp experience</p>
-                    </div>
-                    <div class="quality-item">
-                        <h3>Data Analysis</h3>
-                        <p>Strong analytical skills demonstrated in AI and research projects</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2024 Quincy Loegering. All rights reserved.</p>
-                <div class="social-links">
-                    <a href="mailto:quincy@umich.edu" class="social-link">Email</a>
-                    <a href="https://github.com/quincylo" target="_blank" class="social-link">GitHub</a>
-                    <a href="https://www.linkedin.com/in/quincy-loegering-944617324/" target="_blank" class="social-link">LinkedIn</a>
-                </div>
-            </div>
+<section class="section" aria-labelledby="activities">
+  <div class="wrap">
+    <h2 id="activities">Recent activities</h2>
+    <div class="entries">
+      <article class="entry">
+        <div class="entry-meta">2024</div>
+        <div class="entry-body">
+          <h3>InspiritAI Camp</h3>
+          <p class="sub">AI Research Program</p>
+          <ul>
+            <li>Studied ethical AI and applied it to real problems</li>
+            <li>Built an exoplanet detection program using machine learning</li>
+            <li>Classified astronomical data with peers</li>
+          </ul>
         </div>
-    </footer>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">Summers 2021 to 2025</div>
+        <div class="entry-body">
+          <h3>Head Counselor</h3>
+          <p class="sub">Burr Oak Camp</p>
+          <ul>
+            <li>Supervised groups of up to 16 children ages 3 to 12</li>
+            <li>Trained assistant counselors</li>
+            <li>Managed program quality</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-    <script src="script.js"></script>
+<section class="section" aria-labelledby="qualities">
+  <div class="wrap">
+    <h2 id="qualities">Personal qualities</h2>
+    <dl class="facts">
+      <dt>Leadership</dt>
+      <dd>Led groups of up to 16 children and trained the counselors who worked with me.</dd>
+      <dt>Collaboration</dt>
+      <dd>Worked with peers at InspiritAI Camp to classify astronomical data.</dd>
+      <dt>Positivity</dt>
+      <dd>Steady energy for groups and projects.</dd>
+      <dt>Problem solving</dt>
+      <dd>Breaking problems into steps, in coursework like EECS 280 and in running camp operations.</dd>
+      <dt>Customer service</dt>
+      <dd>Clear, friendly communication with campers and staff.</dd>
+      <dt>Data analysis</dt>
+      <dd>Analyzing astronomical data to detect exoplanets with machine learning.</dd>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-bar">
+    <p>&copy; 2026 Quincy Loegering</p>
+    <div class="footer-links">
+      <a href="mailto:quincylo@umich.edu">Email</a>
+      <a href="https://github.com/quincylo">GitHub</a>
+      <a href="https://www.linkedin.com/in/quincy-loegering-944617324/">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

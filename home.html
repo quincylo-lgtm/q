@@ -1,110 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quincy Loegering - CS Student</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quincy Loegering | Computer Science Student</title>
+<meta name="description" content="Quincy Loegering is a University of Michigan computer science student working on AI and mobile apps.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08182b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <h2>Quincy Loegering</h2>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="home.html" class="nav-link active">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="projects.html" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="interests.html" class="nav-link">Interests</a>
-                </li>
-            </ul>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="home.html">Quincy Loegering</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav">
+        <li><a href="home.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="interests.html">Interests</a></li>
+      </ul>
     </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <h1>Quincy Loegering</h1>
+    <p class="lede">Computer science student at the University of Michigan, working on AI and mobile apps.</p>
+    <p>I'm pursuing a BS in Computer Science with a focus on data structures, algorithms, and machine learning. I like building software that solves practical problems.</p>
+    <p class="actions">
+      <a class="button" href="projects.html">View projects</a>
+      <a href="about.html">About me</a>
+    </p>
+  </div>
+</section>
 
-    <main>
-        <section class="hero">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <h1 class="hero-title">Hi, I'm <span class="highlight">Quincy Loegering</span></h1>
-                    <p class="hero-subtitle">Computer Science Student at University of Michigan</p>
-                    <p class="hero-description">
-                        Passionate about technology, AI, and building innovative solutions. 
-                        Currently pursuing my BS in Computer Science at the University of Michigan 
-                        with a focus on data structures, algorithms, and machine learning.
-                    </p>
-                    <div class="hero-stats">
-                        <div class="stat">
-                            <span class="stat-number">UMich</span>
-                            <span class="stat-label">CS Student</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">2029</span>
-                            <span class="stat-label">Graduation</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">5+</span>
-                            <span class="stat-label">Languages</span>
-                        </div>
-                    </div>
-                    <div class="hero-buttons">
-                        <a href="about.html" class="btn btn-primary">Learn More</a>
-                        <a href="projects.html" class="btn btn-secondary">View Projects</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section class="section" aria-labelledby="glance">
+  <div class="wrap">
+    <h2 id="glance">At a glance</h2>
+    <dl class="facts">
+      <dt>Studying</dt>
+      <dd>BS in Computer Science, University of Michigan</dd>
+      <dt>Graduating</dt>
+      <dd>2029</dd>
+      <dt>Languages</dt>
+      <dd>Swift, Java, C++, Python</dd>
+      <dt>Focus areas</dt>
+      <dd>Software engineering, AI and machine learning, mobile development</dd>
+    </dl>
+  </div>
+</section>
 
-        <section class="quick-facts">
-            <div class="container">
-                <h2 class="section-title">Quick Facts</h2>
-                <div class="facts-grid">
-                    <div class="fact-card">
-                        <div class="fact-icon">🎓</div>
-                        <h3>Education</h3>
-                        <p>University of Michigan<br>BS Computer Science<br>Class of 2029</p>
-                    </div>
-                    <div class="fact-card">
-                        <div class="fact-icon">💻</div>
-                        <h3>Tech Stack</h3>
-                        <p>Swift, Java, C++, Python<br>Data Structures & Algorithms<br>Machine Learning & AI</p>
-                    </div>
-                    <div class="fact-card">
-                        <div class="fact-icon">🚀</div>
-                        <h3>Focus Areas</h3>
-                        <p>Software Engineering<br>AI & Machine Learning<br>Mobile Development</p>
-                    </div>
-                    <div class="fact-card">
-                        <div class="fact-icon">🎵</div>
-                        <h3>Beyond Code</h3>
-                        <p>Music <br>Movies & Entertainment<br>Sports</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025 Quincy Loegering. All rights reserved.</p>
-                <div class="social-links">
-                    <a href="mailto:quincylo@umich.edu" class="social-link">Email</a>
-                    <a href="https://github.com/quincylo" target="_blank" class="social-link">GitHub</a>
-                    <a href="https://www.linkedin.com/in/quincy-loegering-944617324/" target="_blank" class="social-link">LinkedIn</a>
-                </div>
-            </div>
+<section class="section" aria-labelledby="work">
+  <div class="wrap">
+    <h2 id="work">Selected projects</h2>
+    <div class="entries">
+      <article class="entry">
+        <div class="entry-meta">Python, machine learning, data analysis</div>
+        <div class="entry-body">
+          <h3>Exoplanet Detection Program</h3>
+          <p>A machine learning program that classifies exoplanets from astronomical data. I built it with peers at the InspiritAI Camp in 2024.</p>
         </div>
-    </footer>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">Swift, iOS</div>
+        <div class="entry-body">
+          <h3>Mobile Application Development</h3>
+          <p>iOS apps written in Swift, with a focus on user interface and user experience.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="entry-meta">C++</div>
+        <div class="entry-body">
+          <h3>EECS 280 Data Structures</h3>
+          <p>C++ implementations of data structures and algorithms from my University of Michigan coursework, written with an emphasis on efficiency.</p>
+        </div>
+      </article>
+    </div>
+    <p class="section-link"><a href="projects.html">See all projects</a></p>
+  </div>
+</section>
 
-    <script src="script.js"></script>
+<section class="section" aria-labelledby="contact">
+  <div class="wrap">
+    <h2 id="contact">Contact</h2>
+    <dl class="facts">
+      <dt>Email</dt>
+      <dd><a href="mailto:quincylo@umich.edu">quincylo@umich.edu</a></dd>
+      <dt>GitHub</dt>
+      <dd><a href="https://github.com/quincylo">github.com/quincylo</a></dd>
+      <dt>LinkedIn</dt>
+      <dd><a href="https://www.linkedin.com/in/quincy-loegering-944617324/">Quincy Loegering</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-bar">
+    <p>&copy; 2026 Quincy Loegering</p>
+    <div class="footer-links">
+      <a href="mailto:quincylo@umich.edu">Email</a>
+      <a href="https://github.com/quincylo">GitHub</a>
+      <a href="https://www.linkedin.com/in/quincy-loegering-944617324/">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 </body>
-</html> 
+</html>
