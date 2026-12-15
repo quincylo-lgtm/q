@@ -159,7 +159,7 @@
         var s = getComputedStyle(document.documentElement);
         colors.bar = s.getPropertyValue('--bar').trim();
         colors.active = s.getPropertyValue('--active').trim();
-        colors.done = s.getPropertyValue('--accent').trim();
+        colors.done = s.getPropertyValue('--text').trim();
     }
 
     function resize() {
