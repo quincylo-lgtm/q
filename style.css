@@ -59,7 +59,18 @@ footer { margin-top: 6rem; }
 .contact li { margin: 0; }
 footer p { color: var(--muted); margin: 0; }
 .foot-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
-.penguin { flex: none; }
+.penguin { flex: none; cursor: pointer; overflow: visible; }
+.penguin .eyes { transform-box: fill-box; transform-origin: center; transition: transform 0.07s; }
+.penguin.blink .eyes { transform: scaleY(0.1); }
+.penguin .wing-l { transform-origin: 17px 46px; }
+.penguin .wing-r { transform-origin: 63px 46px; }
+.penguin.hop { animation: hop 0.6s ease-out; }
+.penguin.hop .wing-l { animation: flap-l 0.15s ease-in-out 4; }
+.penguin.hop .wing-r { animation: flap-r 0.15s ease-in-out 4; }
+@keyframes hop { 0%,100% { transform: translateY(0); } 35% { transform: translateY(-22px); } 65% { transform: translateY(-22px); } 85% { transform: translateY(0) scaleY(0.94); } }
+@keyframes flap-l { 50% { transform: rotate(35deg); } }
+@keyframes flap-r { 50% { transform: rotate(-35deg); } }
+@media (prefers-reduced-motion: reduce) { .penguin.hop, .penguin.hop .wing { animation: none; } }
 .pupil { transition: transform 0.08s linear; }
 
 /* ---------- Sorting visualizer ---------- */

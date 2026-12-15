@@ -358,3 +358,28 @@
         }
     });
 })();
+
+
+// Penguin extras: random blinking, and a hop with flapping wings on click.
+(function () {
+    'use strict';
+    var svg = document.getElementById('penguin');
+    if (!svg) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    function blink() {
+        svg.classList.add('blink');
+        setTimeout(function () { svg.classList.remove('blink'); }, 140);
+        setTimeout(blink, 2200 + Math.random() * 3500);
+    }
+    setTimeout(blink, 2500);
+
+    svg.addEventListener('click', function () {
+        svg.classList.remove('hop');
+        void svg.getBoundingClientRect(); // restart the animation if clicked again
+        svg.classList.add('hop');
+    });
+    svg.addEventListener('animationend', function (e) {
+        if (e.animationName === 'hop') svg.classList.remove('hop');
+    });
+})();
