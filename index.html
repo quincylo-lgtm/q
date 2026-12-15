@@ -6,13 +6,14 @@
 <title>Quincy Loegering</title>
 <meta name="description" content="Quincy Loegering is a computer science student at the University of Michigan.">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 <div class="page">
 
 <header>
   <h1>Quincy Loegering</h1>
-  <p class="tagline">Computer science student at the University of Michigan, Ann Arbor.</p>
+  <p class="tagline">Computer science student at the University of Michigan, interested in cybersecurity and technology policy.</p>
   <ul class="contact">
     <li><a href="mailto:quincylo@umich.edu">quincylo@umich.edu</a></li>
     <li><a href="https://www.linkedin.com/in/quincyloegering/">LinkedIn</a></li>
@@ -22,18 +23,13 @@
 
 <main>
   <section>
-    <h2>About</h2>
-    <p>I'm a sophomore studying computer science. I'm interested in cybersecurity, technology policy, and public service.</p>
-  </section>
-
-  <section>
     <h2>Education</h2>
     <div class="item">
       <div class="item-head">
         <h3>University of Michigan</h3>
         <span class="date">Expected June 2029</span>
       </div>
-      <p class="org">B.S. in Computer Science, College of LSA. GPA: 3.92/4.0</p>
+      <p class="sub">B.S. in Computer Science, College of LSA. GPA: 3.92/4.0</p>
       <p>Coursework: Programming and Data Structures (EECS 280), Discrete Math (EECS 203), Data Structures and Algorithms (EECS 281), Statistics (STATS 250), Intro to American Politics (POLSCI 111)</p>
     </div>
   </section>
@@ -45,7 +41,7 @@
         <h3>President, previously Recruitment Chair</h3>
         <span class="date">2026 to present</span>
       </div>
-      <p class="org">Tau Epsilon Kappa, a professional technology fraternity</p>
+      <p class="sub">Tau Epsilon Kappa, a professional technology fraternity</p>
       <ul>
         <li>Elected to lead a co-ed fraternity of 100+ active members, directing a 15-person executive board across strategy, operations, and professional development.</li>
         <li>Grew applicant volume by 234% through campus outreach and organized networking events, technical workshops, and social mixers for 250+ prospective members.</li>
@@ -57,7 +53,7 @@
         <h3>Resident Advisor</h3>
         <span class="date">2026 to present</span>
       </div>
-      <p class="org">University of Michigan</p>
+      <p class="sub">University of Michigan</p>
       <ul>
         <li>Support a residential community of 450 students and directly oversee a floor of 40 residents.</li>
         <li>Build an inclusive community through resident engagement and individual support.</li>
@@ -67,13 +63,56 @@
   </section>
 
   <section>
-    <h2>Project</h2>
+    <h2>Projects</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <h3>Sorting algorithm visualizer</h3>
+      </div>
+      <p class="sub">JavaScript and canvas, no libraries</p>
+      <p>Each algorithm is written as a generator, so every comparison and write can be animated one step at a time. Sort the same array with different algorithms to compare how much work each one does.</p>
+
+      <div class="viz">
+        <div class="viz-controls">
+          <label>Algorithm
+            <select id="viz-algo">
+              <option value="bubble">Bubble sort</option>
+              <option value="insertion">Insertion sort</option>
+              <option value="selection">Selection sort</option>
+              <option value="merge">Merge sort</option>
+              <option value="quick" selected>Quicksort</option>
+            </select>
+          </label>
+          <label><span>Items: <output id="viz-size-out">40</output></span>
+            <input id="viz-size" type="range" min="10" max="150" value="40">
+          </label>
+          <label>Speed
+            <input id="viz-speed" type="range" min="1" max="10" value="7">
+          </label>
+          <div class="viz-buttons">
+            <button type="button" id="viz-shuffle">Shuffle</button>
+            <button type="button" id="viz-run" class="primary">Sort</button>
+          </div>
+        </div>
+
+        <canvas id="viz" role="img" aria-label="Bar chart of the array being sorted. Taller bars are larger values."></canvas>
+
+        <dl class="viz-stats">
+          <div><dt>Comparisons</dt><dd id="viz-compare">0</dd></div>
+          <div><dt>Array writes</dt><dd id="viz-writes">0</dd></div>
+          <div class="wide"><dt>Time complexity</dt><dd id="viz-complexity"></dd></div>
+        </dl>
+        <p class="viz-status" id="viz-status" role="status"></p>
+        <noscript><p>The visualizer needs JavaScript turned on.</p></noscript>
+      </div>
+    </div>
+
     <div class="item">
       <div class="item-head">
         <h3>El Coyolar community water infrastructure design</h3>
         <span class="date">December 2024</span>
       </div>
-      <p class="org">John Burroughs School, with Global Brigades</p>
+      <p class="sub">John Burroughs School, with Global Brigades</p>
       <ul>
         <li>Worked on the engineering design of a water distribution system for El Coyolar, Honduras, using geographic and elevation analysis to plan for limited water access.</li>
         <li>Used Google Earth and Fluidit Water to analyze terrain, model system performance, and develop a proposed distribution network.</li>
@@ -89,7 +128,7 @@
         <h3>Fulfillment Expert</h3>
         <span class="date">Summer 2026</span>
       </div>
-      <p class="org">Target, St. Louis, MO</p>
+      <p class="sub">Target, St. Louis, MO</p>
       <ul>
         <li>Fulfilled 150+ pickup and delivery orders a day with 99%+ accuracy.</li>
         <li>Trained and onboarded 8 to 10 new Fulfillment Experts on workflows and order technology.</li>
@@ -101,7 +140,7 @@
         <h3>Head Counselor</h3>
         <span class="date">Summers 2021 to 2025</span>
       </div>
-      <p class="org">Burr Oak Camp, St. Louis, MO</p>
+      <p class="sub">Burr Oak Camp, St. Louis, MO</p>
       <ul>
         <li>Led groups of up to 16 children, ages 3 to 12, over five summers.</li>
         <li>Trained and mentored assistant and middle school counselors while managing daily camp operations.</li>
@@ -112,15 +151,13 @@
 
   <section>
     <h2>Skills</h2>
-    <p><strong>Languages:</strong> C++, Java, Python, Swift</p>
-    <p><strong>Concepts:</strong> Object-oriented programming, machine learning, data analysis, geographic analysis, systems design</p>
-    <p><strong>Tools:</strong> Google Earth, Fluidit Water</p>
+    <dl class="skills">
+      <div><dt>Languages</dt><dd>C++, Java, Python, Swift, JavaScript</dd></div>
+      <div><dt>Concepts</dt><dd>Object-oriented programming, machine learning, data analysis, geographic analysis, systems design</dd></div>
+      <div><dt>Tools</dt><dd>Google Earth, Fluidit Water</dd></div>
+    </dl>
   </section>
 </main>
-
-<footer>
-  <p>Quincy Loegering, Ann Arbor, MI</p>
-</footer>
 
 </div>
 </body>
