@@ -159,7 +159,7 @@
         var s = getComputedStyle(document.documentElement);
         colors.bar = s.getPropertyValue('--bar').trim();
         colors.active = s.getPropertyValue('--active').trim();
-        colors.done = s.getPropertyValue('--text').trim();
+        colors.done = s.getPropertyValue('--done').trim();
     }
 
     function resize() {
@@ -279,4 +279,56 @@
     readColors();
     reset(true);
     resize();
+})();
+
+
+// Background: a few dots drifting slowly, joined by faint lines when close.
+(function () {
+    'use strict';
+    var c = document.getElementById('bg');
+    if (!c || !c.getContext) return;
+    var ctx = c.getContext('2d');
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var dots = [], w = 0, h = 0, dpr = 1, raf = 0, LINK = 170;
+
+    function size() {
+        dpr = window.devicePixelRatio || 1;
+        w = window.innerWidth; h = window.innerHeight;
+        c.width = w * dpr; c.height = h * dpr;
+        var n = Math.min(60, Math.round(w * h / 28000));
+        while (dots.length < n) dots.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25 });
+        dots.length = n;
+        draw();
+    }
+    function step() {
+        for (var i = 0; i < dots.length; i++) {
+            var d = dots[i];
+            d.x += d.vx; d.y += d.vy;
+            if (d.x < 0 || d.x > w) d.vx *= -1;
+            if (d.y < 0 || d.y > h) d.vy *= -1;
+        }
+    }
+    function draw() {
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, w, h);
+        for (var i = 0; i < dots.length; i++) {
+            for (var j = i + 1; j < dots.length; j++) {
+                var dx = dots[i].x - dots[j].x, dy = dots[i].y - dots[j].y;
+                var dist = Math.sqrt(dx * dx + dy * dy);
+                if (dist < LINK) {
+                    ctx.strokeStyle = 'rgba(255,255,255,' + (0.16 * (1 - dist / LINK)) + ')';
+                    ctx.beginPath(); ctx.moveTo(dots[i].x, dots[i].y); ctx.lineTo(dots[j].x, dots[j].y); ctx.stroke();
+                }
+            }
+        }
+        ctx.fillStyle = 'rgba(255,255,255,0.4)';
+        for (var k = 0; k < dots.length; k++) ctx.fillRect(dots[k].x - 1, dots[k].y - 1, 2, 2);
+    }
+    function loop() { step(); draw(); raf = requestAnimationFrame(loop); }
+    function start() { if (!reduce && !raf && !document.hidden) raf = requestAnimationFrame(loop); }
+    function stop() { cancelAnimationFrame(raf); raf = 0; }
+
+    window.addEventListener('resize', size);
+    document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+    size(); start();
 })();

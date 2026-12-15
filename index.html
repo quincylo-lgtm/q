@@ -9,16 +9,26 @@
 <script src="script.js" defer></script>
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 <div class="page">
 
-<header>
-  <h1>Quincy Loegering</h1>
-  <p class="tagline">Computer science student at the University of Michigan</p>
-  <ul class="contact">
-    <li><a href="mailto:quincylo@umich.edu">quincylo@umich.edu</a></li>
-    <li><a href="https://www.linkedin.com/in/quincyloegering/">LinkedIn</a></li>
-    <li><a href="https://github.com/quincylo">GitHub</a></li>
+<nav class="top">
+  <ul class="nav-main">
+    <li><a href="#top">home</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#experience">experience</a></li>
+    <li><a href="#skills">skills</a></li>
   </ul>
+  <ul class="nav-links">
+    <li><a href="https://www.linkedin.com/in/quincyloegering/">linkedin</a></li>
+    <li><a href="https://github.com/quincylo">github</a></li>
+    <li><a href="mailto:quincylo@umich.edu">email</a></li>
+  </ul>
+</nav>
+
+<header id="top">
+  <h1>Quincy Loegering</h1>
+  <p class="tagline">Computer science student at the University of Michigan in Ann Arbor.</p>
 </header>
 
 <main>
@@ -60,7 +70,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="projects">
     <h2>Projects</h2>
 
     <div class="item">
@@ -118,7 +128,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="experience">
     <h2>Work experience</h2>
     <div class="item">
       <div class="item-head">
@@ -144,7 +154,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="skills">
     <h2>Skills</h2>
     <dl class="skills">
       <div><dt>Languages</dt><dd>C++, Java, Python, Swift, JavaScript</dd></div>
@@ -153,6 +163,15 @@
     </dl>
   </section>
 </main>
+
+<footer>
+  <ul class="contact">
+    <li><a href="https://www.linkedin.com/in/quincyloegering/">&#8599; linkedin</a></li>
+    <li><a href="https://github.com/quincylo">&#8599; github</a></li>
+    <li><a href="mailto:quincylo@umich.edu">&#8599; quincylo@umich.edu</a></li>
+  </ul>
+  <p>&copy; 2026 Quincy Loegering</p>
+</footer>
 
 </div>
 </body>
