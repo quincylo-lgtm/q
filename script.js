@@ -289,7 +289,10 @@
     if (!c || !c.getContext) return;
     var ctx = c.getContext('2d');
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var dots = [], w = 0, h = 0, dpr = 1, raf = 0, LINK = 170;
+    var dots = [], w = 0, h = 0, dpr = 1, raf = 0, LINK = 170, POINTER = 190;
+    var pointer = null;
+    document.addEventListener('pointermove', function (e) { pointer = { x: e.clientX, y: e.clientY }; }, { passive: true });
+    document.documentElement.addEventListener('pointerleave', function () { pointer = null; });
 
     function size() {
         dpr = window.devicePixelRatio || 1;
@@ -316,12 +319,22 @@
                 var dx = dots[i].x - dots[j].x, dy = dots[i].y - dots[j].y;
                 var dist = Math.sqrt(dx * dx + dy * dy);
                 if (dist < LINK) {
-                    ctx.strokeStyle = 'rgba(255,255,255,' + (0.16 * (1 - dist / LINK)) + ')';
+                    ctx.strokeStyle = 'rgba(143,179,201,' + (0.16 * (1 - dist / LINK)) + ')';
                     ctx.beginPath(); ctx.moveTo(dots[i].x, dots[i].y); ctx.lineTo(dots[j].x, dots[j].y); ctx.stroke();
                 }
             }
         }
-        ctx.fillStyle = 'rgba(255,255,255,0.4)';
+        if (pointer) {
+            for (var p = 0; p < dots.length; p++) {
+                var px = dots[p].x - pointer.x, py = dots[p].y - pointer.y;
+                var pd = Math.sqrt(px * px + py * py);
+                if (pd < POINTER) {
+                    ctx.strokeStyle = 'rgba(143,179,201,' + (0.3 * (1 - pd / POINTER)) + ')';
+                    ctx.beginPath(); ctx.moveTo(dots[p].x, dots[p].y); ctx.lineTo(pointer.x, pointer.y); ctx.stroke();
+                }
+            }
+        }
+        ctx.fillStyle = 'rgba(170,195,212,0.45)';
         for (var k = 0; k < dots.length; k++) ctx.fillRect(dots[k].x - 1, dots[k].y - 1, 2, 2);
     }
     function loop() { step(); draw(); raf = requestAnimationFrame(loop); }
@@ -383,3 +396,104 @@
         if (e.animationName === 'hop') svg.classList.remove('hop');
     });
 })();
+
+
+// Header: a terminal-style line that types a few short facts, then rests.
+(function () {
+    'use strict';
+    var out = document.getElementById('kicker-text');
+    if (!out) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var lines = ['whoami', 'cat major.txt  # computer science', 'echo $LOCATION  # Ann Arbor, MI', 'whoami'];
+    var li = 0, ci = 0, deleting = false;
+
+    function tick() {
+        var line = lines[li];
+        if (!deleting) {
+            out.textContent = line.slice(0, ++ci);
+            if (ci === line.length) {
+                if (li === lines.length - 1) return; // end on "whoami" and stay
+                deleting = true;
+                return setTimeout(tick, 1600);
+            }
+            return setTimeout(tick, 55 + Math.random() * 60);
+        }
+        out.textContent = line.slice(0, --ci);
+        if (ci === 0) { deleting = false; li++; return setTimeout(tick, 350); }
+        setTimeout(tick, 25);
+    }
+    out.textContent = '';
+    setTimeout(tick, 600);
+})();
+
+
+// Nav: underline the section currently on screen.
+(function () {
+    'use strict';
+    if (!window.IntersectionObserver) return;
+    var links = {};
+    document.querySelectorAll('.nav-main a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var map = { education: 'top' }; // sections without their own nav link
+    var current = null;
+    function set(id) {
+        id = map[id] || id;
+        if (!links[id] || id === current) return;
+        if (current && links[current]) links[current].classList.remove('current');
+        links[id].classList.add('current');
+        current = id;
+    }
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) set(e.target.id); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('header[id], section[id]').forEach(function (s) { io.observe(s); });
+    set('top');
+})();
+
+
+// Penguin says hi: a short line in a speech bubble on click or Enter.
+// It also cheers when the sorting visualizer finishes.
+(function () {
+    'use strict';
+    var svg = document.getElementById('penguin');
+    var bubble = document.getElementById('bubble');
+    if (!svg || !bubble) return;
+    var lines = [
+        'Hi! I\u2019m the site mascot.',
+        'Try the sorting visualizer up top.',
+        'Quicksort is my favorite. Don\u2019t tell merge sort.',
+        'Go Blue!',
+        'Fun fact: penguins can\u2019t fly, but this site loads fast.',
+        'Want to chat? The email link is right there.'
+    ];
+    var i = 0, hideTimer = 0;
+
+    function say(text) {
+        bubble.textContent = text;
+        bubble.classList.add('show');
+        clearTimeout(hideTimer);
+        hideTimer = setTimeout(function () { bubble.classList.remove('show'); }, 3200);
+    }
+    function next() { say(lines[i]); i = (i + 1) % lines.length; }
+
+    svg.addEventListener('click', next);
+    svg.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); svg.dispatchEvent(new MouseEvent('click')); }
+    });
+    svg.addEventListener('mouseenter', function () {
+        svg.classList.remove('wave'); void svg.getBoundingClientRect(); svg.classList.add('wave');
+    });
+    svg.addEventListener('animationend', function (e) { if (e.animationName === 'wave') svg.classList.remove('wave'); });
+
+    // Watch the visualizer's status line; when a sort finishes, cheer.
+    var status = document.getElementById('viz-status');
+    if (status && window.MutationObserver) {
+        new MutationObserver(function () {
+            if (/^Sorted /.test(status.textContent)) {
+                var m = status.textContent.match(/with ([\d,]+) comparisons/);
+                say(m ? 'Sorted in ' + m[1] + ' comparisons. Nice!' : 'Sorted. Nice!');
+                svg.classList.remove('hop'); void svg.getBoundingClientRect(); svg.classList.add('hop');
+            }
+        }).observe(status, { childList: true, characterData: true, subtree: true });
+    }
+})();
+
