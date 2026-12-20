@@ -398,35 +398,6 @@
 })();
 
 
-// Header: a terminal-style line that types a few short facts, then rests.
-(function () {
-    'use strict';
-    var out = document.getElementById('kicker-text');
-    if (!out) return;
-    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var lines = ['whoami', 'cat major.txt  # computer science', 'echo $LOCATION  # Ann Arbor, MI', 'whoami'];
-    var li = 0, ci = 0, deleting = false;
-
-    function tick() {
-        var line = lines[li];
-        if (!deleting) {
-            out.textContent = line.slice(0, ++ci);
-            if (ci === line.length) {
-                if (li === lines.length - 1) return; // end on "whoami" and stay
-                deleting = true;
-                return setTimeout(tick, 1600);
-            }
-            return setTimeout(tick, 55 + Math.random() * 60);
-        }
-        out.textContent = line.slice(0, --ci);
-        if (ci === 0) { deleting = false; li++; return setTimeout(tick, 350); }
-        setTimeout(tick, 25);
-    }
-    out.textContent = '';
-    setTimeout(tick, 600);
-})();
-
-
 // Nav: underline the section currently on screen.
 (function () {
     'use strict';
